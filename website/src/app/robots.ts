@@ -10,5 +10,6 @@ export default function robots(): MetadataRoute.Robots {
       },
     ],
     sitemap: "https://www.mcast.fun/sitemap.xml",
+    host: "https://www.mcast.fun",
   };
 }
