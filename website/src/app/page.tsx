@@ -135,7 +135,7 @@ export default function Home() {
         />
         <div className="wrap nav">
           <a className="brand" href="#home" aria-label="MCast home">
-            <img src="/assets/mcast-logo.png" alt="MCast" />
+            <img src="/assets/mcast-logo.png" alt="MCast Logo" width={148} height={43} />
           </a>
           <nav
             className={`nav-links ${navOpen ? "open" : ""}`}
@@ -953,7 +953,7 @@ export default function Home() {
           <div className="footer-top">
             <div className="footer-brand">
               <a href="#home">
-                <img src="/assets/mcast-logo.png" alt="MCast" />
+                <img src="/assets/mcast-logo.png" alt="MCast Logo" width={148} height={43} />
               </a>
               <p>YouTube live streaming status plugin for Minecraft servers. Your stream. Your server. Connected.</p>
             </div>

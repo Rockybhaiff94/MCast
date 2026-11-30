@@ -14,35 +14,58 @@ export const metadata: Metadata = {
     template: "%s | MCast",
   },
   description:
-    "Discover MCast, a Minecraft plugin that connects YouTube streamers with their Minecraft servers. Show live streaming status, link YouTube channels, and make your SMP more streamer-friendly.",
+    "MCast connects YouTube streamers with their Minecraft servers. Show live streaming status on in-game nametags, link channels with ease, and boost community engagement.",
   keywords: [
     "Minecraft YouTube plugin",
     "Minecraft streaming plugin",
     "YouTube live status Minecraft",
     "Minecraft streamer plugin",
     "Minecraft SMP streaming",
+    "PaperMC YouTube live plugin",
+    "Minecraft nametag live indicator",
+    "MCast LiveStatus",
+    "Minecraft stream announcement plugin",
     "MCast",
   ],
+  authors: [{ name: "MCast Team", url: "https://www.mcast.fun" }],
+  category: "technology",
   alternates: {
     canonical: "https://www.mcast.fun",
   },
   openGraph: {
     title: "MCast – YouTube Live Status Plugin for Minecraft",
     description:
-      "Discover MCast, a Minecraft plugin that connects YouTube streamers with their Minecraft servers. Show live streaming status and make your SMP more streamer-friendly.",
+      "MCast connects YouTube streamers with their Minecraft servers. Show live streaming status on in-game nametags, link channels with ease, and boost community engagement.",
     type: "website",
     url: "https://www.mcast.fun",
     siteName: "MCast",
+    locale: "en_US",
+    images: [
+      {
+        url: "/assets/hero-scene.png",
+        width: 1200,
+        height: 630,
+        alt: "MCast - YouTube Live Status Minecraft Plugin",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "MCast – YouTube Live Status Plugin for Minecraft",
     description:
-      "A Minecraft plugin that shows YouTube live streaming status in-game. Connect your channel and let your community know when you're live.",
+      "MCast connects YouTube streamers with their Minecraft servers. Show live streaming status on in-game nametags, link channels with ease, and boost community engagement.",
+    images: ["/assets/hero-scene.png"],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 
